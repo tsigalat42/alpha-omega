@@ -1,0 +1,8 @@
+body { margin: 0; background: #1a120d; color: #e8dcc4; font: 17px/1.6 Georgia, "EB Garamond", serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; }
+h1 { font-size: 2.4em; margin: 0; letter-spacing: .04em; color: #f2e3bf; }
+.sous-titre { margin: 0 0 32px; font-size: 1.2em; color: #c9a86a; letter-spacing: .3em; text-transform: uppercase; }
+h2 { margin-top: 36px; font-size: 1.2em; color: #c9a86a; }
+.date { color: #a8977a; font-style: italic; }
+a { color: #e0b766; }
+nav { margin-top: 48px; padding-top: 16px; border-top: 1px solid #4a3a2a; }
